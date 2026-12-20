@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regulated &amp; Merchant Utility Valuation | Fernando Nuno, CFA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Suite Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="../../index.html" class="brand-link">Fernando Nuno, CFA</a>
+        <span class="header-sep" aria-hidden="true">|</span>
+        <nav class="suite-nav" aria-label="Fundamental energy research suite">
+          <a href="../wholesale-power/index.html" class="suite-tab">Wholesale Power</a>
+          <a href="../natural-gas-basis/index.html" class="suite-tab">Natural Gas Basis</a>
+          <a href="#" class="suite-tab active" aria-current="page">Utility Valuation</a>
+        </nav>
+      </div>
+      <div class="header-right">
+        <a href="../../index.html#research" class="nav-link">&larr; Portfolio</a>
+        <a href="https://github.com/macro-dx/regulated-merchant-utility-valuation" target="_blank" rel="noopener noreferrer" class="nav-link">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container page-main">
+
+    <!-- 1. Masthead -->
+    <section class="masthead">
+      <div class="masthead-grid">
+        <div>
+          <h1 class="page-title">Regulated &amp; Merchant Utility Valuation</h1>
+          <p class="page-lead">
+            Rate-base capital structure modeling, allowed vs. earned ROE benchmarking, FFO/Debt credit agency threshold testing, and sum-of-the-parts valuation across investor-owned utilities and merchant IPPs.
+          </p>
+          <div class="note-switcher">
+            <div class="note-tabs" role="tablist" aria-label="Research overview notes">
+              <button type="button" role="tab" class="note-tab active" data-note="scope" aria-selected="true">What it models</button>
+              <button type="button" role="tab" class="note-tab" data-note="desk" aria-selected="false">Desk application</button>
+              <button type="button" role="tab" class="note-tab" data-note="limits" aria-selected="false">Key limitations</button>
+            </div>
+            <p id="note-body" class="note-body">
+              Projects 5-year rate-base roll-forwards, earned ROE after regulatory lag, and FFO/Debt credit cushions across 6 representative utility and IPP archetypes anchored to live Treasury and BBB corporate debt yields.
+            </p>
+          </div>
+        </div>
+
+        <aside class="masthead-aside">
+          <dl class="spec-ledger">
+            <div class="spec-row">
+              <dt>Utility archetypes</dt>
+              <dd class="mono">IOU &middot; T&amp;D &middot; Hybrid &middot; Merchant IPP</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Credit framework</dt>
+              <dd class="mono">FFO/Debt &middot; DSCR &middot; Interest Cov.</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Rate anchor</dt>
+              <dd id="spec-rates" class="mono">10Y UST 4.99% &middot; BBB OAS 1.25%</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Forecast horizon</dt>
+              <dd class="mono copper">5-Year Rate Base &amp; Cash Flow</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Archetype Selector + Macro/Regulatory Regime -->
+    <section class="hub-selector-section">
+      <div class="hub-header-bar">
+        <div class="hub-heading-wrap">
+          <h2 id="u-title" class="hub-title">Southeast Vertically Integrated IOU <span class="mono copper hub-code">SE_IOU</span></h2>
+          <p id="u-sub" class="hub-sub">Constructive Formula Rate Plan &nbsp;&middot;&nbsp; 52% Equity / 48% Debt &nbsp;&middot;&nbsp; Allowed ROE 10.1% &nbsp;&middot;&nbsp; Rating: Baa1</p>
+        </div>
+
+        <div class="regime-toggle" role="radiogroup" aria-label="Regulatory and rate regime">
+          <button type="button" class="regime-btn active" data-regime="baseline">Constructive Base</button>
+          <button type="button" class="regime-btn" data-regime="rates">+100 bps Rates</button>
+          <button type="button" class="regime-btn" data-regime="lag">Reg. Lag &amp; CapEx</button>
+        </div>
+      </div>
+
+      <div id="u-strip" class="hub-strip" role="listbox" aria-label="Select utility archetype"></div>
+    </section>
+
+    <!-- 3. Centerpiece: 5-Year Rate Base & FFO/Debt Trajectory + Valuation & Credit Ledger -->
+    <section class="centerpiece-band">
+      <div class="centerpiece-chart-col">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">5-year rate-base growth &amp; FFO/Debt trajectory</h2>
+            <p class="panel-sub">Hover Y1-Y5 to inspect Rate Base / EV ($B), Annual CapEx ($B), and FFO/Debt (%) vs. downgrade trigger.</p>
+          </div>
+          <div class="chart-legend">
+            <span><i class="leg-bar"></i>Rate Base ($B)</span>
+            <span><i class="leg-bar-lt"></i>CapEx ($B)</span>
+            <span><i class="leg-line"></i>FFO/Debt (%)</span>
+          </div>
+        </div>
+
+        <div id="rb-chart" class="chart-box"></div>
+
+        <div id="rb-readout" class="readout-strip readout-forest mono">
+          Hover over Y1-Y5 to inspect rate-base expansion, capital intensity, and credit cushion.
+        </div>
+      </div>
+
+      <aside class="centerpiece-ledger-col">
+        <h2 class="ledger-heading">Valuation &amp; credit summary</h2>
+        <div class="ledger-list">
+          <div class="ledger-item">
+            <div>
+              <span class="ledger-label">Earned ROE vs. allowed</span>
+              <span id="d-spread-ust" class="ledger-sub">ROE spread over 10Y UST</span>
+            </div>
+            <div class="ledger-val-col">
+              <span id="d-roe" class="mono ledger-val-lg green">9.8%</span>
+              <span id="d-allow" class="mono ledger-sub-val">Allowed 10.1%</span>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div>
+              <span class="ledger-label">FFO / Total Debt (Y1)</span>
+              <span id="d-trig" class="ledger-sub">vs. downgrade threshold</span>
+            </div>
+            <div class="ledger-val-col">
+              <span id="d-ffo" class="mono ledger-val">17.8%</span>
+              <span id="d-cush" class="mono ledger-sub-val green">+280 bps cushion</span>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div>
+              <span class="ledger-label">Implied P/E &amp; P/Rate Base</span>
+              <span class="ledger-sub">Gordon growth fair multiple</span>
+            </div>
+            <div class="ledger-val-col">
+              <span id="d-pe" class="mono ledger-val">16.4x</span>
+              <span id="d-prb" class="mono ledger-sub-val">1.61x Rate Base</span>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div>
+              <span class="ledger-label">DSCR / Interest coverage</span>
+              <span id="d-cod" class="ledger-sub">Embedded cost of debt</span>
+            </div>
+            <div class="ledger-val-col">
+              <span id="d-dscr" class="mono ledger-val copper">3.4x</span>
+              <span id="d-intcov" class="mono ledger-sub-val">EBITDA/Int 4.8x</span>
+            </div>
+          </div>
+
+          <div class="ledger-item">
+            <div>
+              <span class="ledger-label">Implied Total Return (TSR)</span>
+              <span class="ledger-sub">Dividend yield + EPS CAGR</span>
+            </div>
+            <div class="ledger-val-col">
+              <span id="d-tsr" class="mono ledger-val">10.4%</span>
+              <span id="d-div" class="mono ledger-sub-val">Yield 3.8% &middot; g 6.6%</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 4. Lower Band: Peer FFO/Debt vs Downgrade Threshold + Capital Structure & Thesis -->
+    <section class="lower-band">
+      <div class="lower-left-col">
+        <div class="panel-head">
+          <div>
+            <h2 class="panel-title">Cross-sector FFO/Debt cushion vs. downgrade threshold</h2>
+            <p class="panel-sub">Compares Y1 FFO/Debt (%) across all 6 utility archetypes against Moody's Baa downgrade trigger (copper mark).</p>
+          </div>
+        </div>
+        <div id="peer-chart" class="chart-box"></div>
+        <div id="peer-readout" class="readout-strip readout-copper mono">
+          Hover over any archetype bar to inspect FFO/Debt, downgrade trigger, and Debt/Cap.
+        </div>
+      </div>
+
+      <div class="lower-right-col">
+        <div>
+          <h2 class="panel-title panel-title-ruled">Capital structure &amp; return decomposition</h2>
+          <p class="panel-sub" style="margin-top: 8px;">Breaks down regulatory WACC, earned ROE, and embedded financing cost.</p>
+
+          <div id="wacc-bars" class="margin-bars"></div>
+
+          <div class="credit-grid">
+            <div class="credit-cell">
+              <span class="credit-k">Equity layer</span>
+              <span id="c-eq" class="mono credit-v">52%</span>
+            </div>
+            <div class="credit-cell">
+              <span class="credit-k">Rate Base CAGR</span>
+              <span id="c-cagr" class="mono credit-v green">6.8%</span>
+            </div>
+            <div class="credit-cell">
+              <span class="credit-k">Payout ratio</span>
+              <span id="c-pay" class="mono credit-v copper">64%</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="desk-thesis" class="readout-strip readout-forest desk-note">
+          <strong class="strong">Credit &amp; valuation thesis:</strong> Loading utility profile...
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Analytical Workbench Tabs -->
+    <section class="workbench-band">
+      <div class="workbench-tabs" role="tablist" aria-label="Analytical workbench">
+        <button type="button" role="tab" class="wb-tab active" data-wb="stress" aria-selected="true">ROE, CapEx &amp; Capital Overrides</button>
+        <button type="button" role="tab" class="wb-tab" data-wb="compare" aria-selected="false">6-Archetype Comparison</button>
+        <button type="button" role="tab" class="wb-tab" data-wb="schedule" aria-selected="false">5-Year Credit Schedule</button>
+        <button type="button" role="tab" class="wb-tab" data-wb="brief" aria-selected="false">Executive Credit Brief</button>
+      </div>
+
+      <!-- Tab 1: Overrides -->
+      <div id="wb-stress" class="wb-panel active">
+        <div class="stress-header">
+          <div>
+            <h3 class="wb-heading">Interactive rate-case &amp; balance-sheet overrides</h3>
+            <p class="panel-sub">Adjust allowed ROE, regulatory lag, CapEx intensity, or regulatory equity layer to test downgrade triggers and fair valuation live.</p>
+          </div>
+          <button type="button" id="reset-stress" class="btn-square-outline">Reset to baseline</button>
+        </div>
+
+        <div class="sliders-grid">
+          <div class="slider-field">
+            <div class="slider-top">
+              <label for="sl-roe">Allowed ROE</label>
+              <span id="val-roe" class="mono strong">10.1%</span>
+            </div>
+            <input type="range" id="sl-roe" min="7.5" max="15.0" step="0.1" value="10.1" />
+            <span class="slider-hint">Authorized return on regulatory equity (or mid-cycle IPP ROE)</span>
+          </div>
+
+          <div class="slider-field">
+            <div class="slider-top">
+              <label for="sl-lag">Regulatory lag drag</label>
+              <span id="val-lag" class="mono strong">0.30%</span>
+            </div>
+            <input type="range" id="sl-lag" min="0.0" max="2.0" step="0.05" value="0.30" />
+            <span class="slider-hint">Difference between authorized ROE and realized earned ROE</span>
+          </div>
+
+          <div class="slider-field">
+            <div class="slider-top">
+              <label for="sl-capex">Annual CapEx (% of Rate Base)</label>
+              <span id="val-capex" class="mono strong">11.2%</span>
+            </div>
+            <input type="range" id="sl-capex" min="4.0" max="18.0" step="0.2" value="11.2" />
+            <span class="slider-hint">Drives 5-year Rate Base CAGR and incremental debt funding</span>
+          </div>
+
+          <div class="slider-field">
+            <div class="slider-top">
+              <label for="sl-eq">Regulatory equity layer</label>
+              <span id="val-eq" class="mono strong">52%</span>
+            </div>
+            <input type="range" id="sl-eq" min="35" max="60" step="1" value="52" />
+            <span class="slider-hint">Higher equity layer strengthens FFO/Debt cushion and DSCR</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: 6-Archetype Comparison -->
+      <div id="wb-compare" class="wb-panel">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Archetype</th>
+                <th>Rating</th>
+                <th class="num">Equity %</th>
+                <th class="num">Earned ROE</th>
+                <th class="num">WACC</th>
+                <th class="num">RB CAGR</th>
+                <th class="num">Y1 FFO/Debt</th>
+                <th class="num">Cushion</th>
+                <th class="num">P/Rate Base</th>
+                <th class="num">P/E</th>
+              </tr>
+            </thead>
+            <tbody id="compare-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 3: 5-Year Credit Schedule -->
+      <div id="wb-schedule" class="wb-panel">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th class="num">Rate Base ($B)</th>
+                <th class="num">CapEx ($B)</th>
+                <th class="num">Total Debt ($B)</th>
+                <th class="num">FFO ($B)</th>
+                <th class="num">EBITDA ($B)</th>
+                <th class="num">FFO / Debt</th>
+                <th class="num">Cushion (bps)</th>
+                <th class="num">DSCR</th>
+                <th class="num">EBITDA / Int</th>
+              </tr>
+            </thead>
+            <tbody id="schedule-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 4: Gated Executive Credit Brief -->
+      <div id="wb-brief" class="wb-panel">
+        <div class="brief-controls">
+          <div>
+            <h3 class="wb-heading">Generate credit &amp; valuation brief</h3>
+            <p class="panel-sub">Produces a concise institutional credit note for the active utility archetype and stress regime. Access code required (2 briefs per visitor).</p>
+          </div>
+          <form id="brief-form" class="brief-form">
+            <input type="password" id="brief-code" class="input-square mono" placeholder="Access code" autocomplete="off" required />
+            <button type="submit" id="brief-submit" class="btn-square-solid">Generate brief</button>
+          </form>
+        </div>
+        <div id="brief-status-msg" class="panel-sub" style="margin-top: 10px;"></div>
+        <div id="brief-output" class="brief-output hidden"></div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span id="footer-source">Source: FRED 10Y Treasury (DGS10), ICE BofA BBB OAS &amp; Public Regulatory Benchmarks</span>
+      <span class="mono">Public benchmarks only &middot; No proprietary marks</span>
+    </footer>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
