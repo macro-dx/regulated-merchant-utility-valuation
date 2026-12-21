@@ -1,7 +1,7 @@
 {
   "ust_10y_pct": 4.99,
   "ust_date": "2026-12-17",
-  "bbb_oas_pct": 1.25,
+  "bbb_oas_pct": 1.22,
   "data_source": "FRED 10Y Treasury (DGS10), ICE BofA BBB OAS & Public Regulatory Benchmarks",
   "archetype_count": 6,
   "archetypes": [
@@ -32,8 +32,8 @@
           "roe_spread_ust": 4.81,
           "eq_pct": 52.0,
           "debt_pct": 48.0,
-          "cost_of_debt": 4.89,
-          "wacc": 6.95,
+          "cost_of_debt": 4.87,
+          "wacc": 6.94,
           "rate_base_cagr": 6.8,
           "p_rb_multiple": 1.43,
           "pe_multiple": 14.6,
@@ -41,7 +41,7 @@
           "y1_ffo_debt": 22.07,
           "y1_cushion_bps": 707,
           "y1_dscr": 2.87,
-          "y1_int_cov": 6.0,
+          "y1_int_cov": 6.01,
           "years": [
             {
               "year": "Y1",
@@ -51,12 +51,12 @@
               "debt_b": 20.16,
               "net_income_b": 2.14,
               "ffo_b": 4.45,
-              "ebitda_b": 5.91,
+              "ebitda_b": 5.9,
               "interest_b": 0.98,
               "ffo_debt_pct": 22.07,
               "cushion_bps": 707,
               "dscr": 2.87,
-              "int_cov": 6.0
+              "int_cov": 6.01
             },
             {
               "year": "Y2",
@@ -67,11 +67,11 @@
               "net_income_b": 2.29,
               "ffo_b": 4.75,
               "ebitda_b": 6.35,
-              "interest_b": 1.1,
+              "interest_b": 1.09,
               "ffo_debt_pct": 21.2,
               "cushion_bps": 620,
               "dscr": 2.78,
-              "int_cov": 5.8
+              "int_cov": 5.81
             },
             {
               "year": "Y3",
@@ -81,12 +81,12 @@
               "debt_b": 24.83,
               "net_income_b": 2.44,
               "ffo_b": 5.08,
-              "ebitda_b": 6.83,
+              "ebitda_b": 6.82,
               "interest_b": 1.21,
               "ffo_debt_pct": 20.44,
               "cushion_bps": 544,
               "dscr": 2.7,
-              "int_cov": 5.63
+              "int_cov": 5.64
             },
             {
               "year": "Y4",
@@ -101,7 +101,7 @@
               "ffo_debt_pct": 19.78,
               "cushion_bps": 478,
               "dscr": 2.63,
-              "int_cov": 5.48
+              "int_cov": 5.49
             },
             {
               "year": "Y5",
@@ -111,12 +111,12 @@
               "debt_b": 30.16,
               "net_income_b": 2.78,
               "ffo_b": 5.79,
-              "ebitda_b": 7.88,
+              "ebitda_b": 7.87,
               "interest_b": 1.47,
               "ffo_debt_pct": 19.2,
               "cushion_bps": 420,
               "dscr": 2.57,
-              "int_cov": 5.35
+              "int_cov": 5.36
             }
           ]
         },
@@ -127,7 +127,7 @@
           "roe_spread_ust": 3.81,
           "eq_pct": 52.0,
           "debt_pct": 48.0,
-          "cost_of_debt": 5.54,
+          "cost_of_debt": 5.52,
           "wacc": 7.19,
           "rate_base_cagr": 6.8,
           "p_rb_multiple": 1.06,
@@ -136,7 +136,7 @@
           "y1_ffo_debt": 21.74,
           "y1_cushion_bps": 674,
           "y1_dscr": 2.72,
-          "y1_int_cov": 5.35,
+          "y1_int_cov": 5.36,
           "years": [
             {
               "year": "Y1",
@@ -147,11 +147,11 @@
               "net_income_b": 2.14,
               "ffo_b": 4.38,
               "ebitda_b": 5.97,
-              "interest_b": 1.12,
+              "interest_b": 1.11,
               "ffo_debt_pct": 21.74,
               "cushion_bps": 674,
               "dscr": 2.72,
-              "int_cov": 5.35
+              "int_cov": 5.36
             },
             {
               "year": "Y2",
@@ -176,12 +176,12 @@
               "debt_b": 24.83,
               "net_income_b": 2.44,
               "ffo_b": 4.99,
-              "ebitda_b": 6.91,
+              "ebitda_b": 6.9,
               "interest_b": 1.37,
               "ffo_debt_pct": 20.11,
               "cushion_bps": 511,
               "dscr": 2.56,
-              "int_cov": 5.02
+              "int_cov": 5.03
             },
             {
               "year": "Y4",
@@ -192,11 +192,11 @@
               "net_income_b": 2.61,
               "ffo_b": 5.33,
               "ebitda_b": 7.42,
-              "interest_b": 1.52,
+              "interest_b": 1.51,
               "ffo_debt_pct": 19.45,
               "cushion_bps": 445,
               "dscr": 2.49,
-              "int_cov": 4.89
+              "int_cov": 4.9
             },
             {
               "year": "Y5",
@@ -222,8 +222,8 @@
           "roe_spread_ust": 4.06,
           "eq_pct": 52.0,
           "debt_pct": 48.0,
-          "cost_of_debt": 4.89,
-          "wacc": 6.56,
+          "cost_of_debt": 4.87,
+          "wacc": 6.55,
           "rate_base_cagr": 8.48,
           "p_rb_multiple": 1.21,
           "pe_multiple": 13.4,
@@ -231,7 +231,7 @@
           "y1_ffo_debt": 21.26,
           "y1_cushion_bps": 626,
           "y1_dscr": 2.79,
-          "y1_int_cov": 5.79,
+          "y1_int_cov": 5.8,
           "years": [
             {
               "year": "Y1",
@@ -241,12 +241,12 @@
               "debt_b": 20.16,
               "net_income_b": 1.98,
               "ffo_b": 4.29,
-              "ebitda_b": 5.71,
+              "ebitda_b": 5.7,
               "interest_b": 0.98,
               "ffo_debt_pct": 21.26,
               "cushion_bps": 626,
               "dscr": 2.79,
-              "int_cov": 5.79
+              "int_cov": 5.8
             },
             {
               "year": "Y2",
@@ -261,7 +261,7 @@
               "ffo_debt_pct": 20.15,
               "cushion_bps": 515,
               "dscr": 2.67,
-              "int_cov": 5.54
+              "int_cov": 5.55
             },
             {
               "year": "Y3",
@@ -276,7 +276,7 @@
               "ffo_debt_pct": 19.22,
               "cushion_bps": 422,
               "dscr": 2.57,
-              "int_cov": 5.33
+              "int_cov": 5.34
             },
             {
               "year": "Y4",
@@ -286,11 +286,11 @@
               "debt_b": 29.69,
               "net_income_b": 2.52,
               "ffo_b": 5.47,
-              "ebitda_b": 7.48,
+              "ebitda_b": 7.47,
               "interest_b": 1.45,
               "ffo_debt_pct": 18.43,
               "cushion_bps": 343,
-              "dscr": 2.48,
+              "dscr": 2.49,
               "int_cov": 5.16
             },
             {
@@ -339,7 +339,7 @@
           "roe_spread_ust": 4.31,
           "eq_pct": 45.0,
           "debt_pct": 55.0,
-          "cost_of_debt": 5.08,
+          "cost_of_debt": 5.07,
           "wacc": 6.39,
           "rate_base_cagr": 8.4,
           "p_rb_multiple": 1.32,
@@ -348,7 +348,7 @@
           "y1_ffo_debt": 17.97,
           "y1_cushion_bps": 397,
           "y1_dscr": 2.41,
-          "y1_int_cov": 4.86,
+          "y1_int_cov": 4.87,
           "years": [
             {
               "year": "Y1",
@@ -363,7 +363,7 @@
               "ffo_debt_pct": 17.97,
               "cushion_bps": 397,
               "dscr": 2.41,
-              "int_cov": 4.86
+              "int_cov": 4.87
             },
             {
               "year": "Y2",
@@ -389,11 +389,11 @@
               "net_income_b": 1.38,
               "ffo_b": 3.25,
               "ebitda_b": 4.55,
-              "interest_b": 1.0,
+              "interest_b": 0.99,
               "ffo_debt_pct": 16.62,
               "cushion_bps": 262,
-              "dscr": 2.26,
-              "int_cov": 4.57
+              "dscr": 2.27,
+              "int_cov": 4.58
             },
             {
               "year": "Y4",
@@ -434,8 +434,8 @@
           "roe_spread_ust": 3.31,
           "eq_pct": 45.0,
           "debt_pct": 55.0,
-          "cost_of_debt": 5.74,
-          "wacc": 6.68,
+          "cost_of_debt": 5.72,
+          "wacc": 6.67,
           "rate_base_cagr": 8.4,
           "p_rb_multiple": 0.88,
           "pe_multiple": 9.5,
@@ -453,7 +453,7 @@
               "debt_b": 15.4,
               "net_income_b": 1.17,
               "ffo_b": 2.71,
-              "ebitda_b": 3.86,
+              "ebitda_b": 3.85,
               "interest_b": 0.88,
               "ffo_debt_pct": 17.63,
               "cushion_bps": 363,
@@ -482,7 +482,7 @@
               "depr_b": 1.51,
               "debt_b": 19.57,
               "net_income_b": 1.38,
-              "ffo_b": 3.18,
+              "ffo_b": 3.19,
               "ebitda_b": 4.61,
               "interest_b": 1.12,
               "ffo_debt_pct": 16.27,
@@ -498,7 +498,7 @@
               "debt_b": 21.92,
               "net_income_b": 1.49,
               "ffo_b": 3.45,
-              "ebitda_b": 5.04,
+              "ebitda_b": 5.03,
               "interest_b": 1.26,
               "ffo_debt_pct": 15.74,
               "cushion_bps": 174,
@@ -513,7 +513,7 @@
               "debt_b": 24.47,
               "net_income_b": 1.62,
               "ffo_b": 3.74,
-              "ebitda_b": 5.5,
+              "ebitda_b": 5.49,
               "interest_b": 1.4,
               "ffo_debt_pct": 15.27,
               "cushion_bps": 127,
@@ -529,8 +529,8 @@
           "roe_spread_ust": 3.56,
           "eq_pct": 45.0,
           "debt_pct": 55.0,
-          "cost_of_debt": 5.08,
-          "wacc": 6.06,
+          "cost_of_debt": 5.07,
+          "wacc": 6.05,
           "rate_base_cagr": 10.35,
           "p_rb_multiple": 0.98,
           "pe_multiple": 11.5,
@@ -567,8 +567,8 @@
               "interest_b": 0.91,
               "ffo_debt_pct": 16.43,
               "cushion_bps": 243,
-              "dscr": 2.24,
-              "int_cov": 4.52
+              "dscr": 2.25,
+              "int_cov": 4.53
             },
             {
               "year": "Y3",
@@ -579,7 +579,7 @@
               "net_income_b": 1.31,
               "ffo_b": 3.26,
               "ebitda_b": 4.6,
-              "interest_b": 1.06,
+              "interest_b": 1.05,
               "ffo_debt_pct": 15.67,
               "cushion_bps": 167,
               "dscr": 2.17,
@@ -593,12 +593,12 @@
               "debt_b": 23.88,
               "net_income_b": 1.45,
               "ffo_b": 3.59,
-              "ebitda_b": 5.13,
+              "ebitda_b": 5.12,
               "interest_b": 1.21,
               "ffo_debt_pct": 15.04,
               "cushion_bps": 104,
               "dscr": 2.1,
-              "int_cov": 4.22
+              "int_cov": 4.23
             },
             {
               "year": "Y5",
@@ -612,7 +612,7 @@
               "interest_b": 1.39,
               "ffo_debt_pct": 14.51,
               "cushion_bps": 51,
-              "dscr": 2.04,
+              "dscr": 2.05,
               "int_cov": 4.11
             }
           ]
@@ -646,8 +646,8 @@
           "roe_spread_ust": 4.01,
           "eq_pct": 50.0,
           "debt_pct": 50.0,
-          "cost_of_debt": 4.99,
-          "wacc": 6.47,
+          "cost_of_debt": 4.97,
+          "wacc": 6.46,
           "rate_base_cagr": 6.2,
           "p_rb_multiple": 1.12,
           "pe_multiple": 12.5,
@@ -655,7 +655,7 @@
           "y1_ffo_debt": 19.6,
           "y1_cushion_bps": 560,
           "y1_dscr": 2.59,
-          "y1_int_cov": 5.33,
+          "y1_int_cov": 5.34,
           "years": [
             {
               "year": "Y1",
@@ -670,7 +670,7 @@
               "ffo_debt_pct": 19.6,
               "cushion_bps": 560,
               "dscr": 2.59,
-              "int_cov": 5.33
+              "int_cov": 5.34
             },
             {
               "year": "Y2",
@@ -680,12 +680,12 @@
               "debt_b": 17.11,
               "net_income_b": 1.48,
               "ffo_b": 3.23,
-              "ebitda_b": 4.41,
+              "ebitda_b": 4.4,
               "interest_b": 0.85,
               "ffo_debt_pct": 18.85,
               "cushion_bps": 485,
-              "dscr": 2.51,
-              "int_cov": 5.16
+              "dscr": 2.52,
+              "int_cov": 5.17
             },
             {
               "year": "Y3",
@@ -699,8 +699,8 @@
               "interest_b": 0.94,
               "ffo_debt_pct": 18.2,
               "cushion_bps": 420,
-              "dscr": 2.44,
-              "int_cov": 5.02
+              "dscr": 2.45,
+              "int_cov": 5.03
             },
             {
               "year": "Y4",
@@ -710,12 +710,12 @@
               "debt_b": 20.64,
               "net_income_b": 1.67,
               "ffo_b": 3.64,
-              "ebitda_b": 5.04,
+              "ebitda_b": 5.03,
               "interest_b": 1.03,
               "ffo_debt_pct": 17.63,
               "cushion_bps": 363,
-              "dscr": 2.38,
-              "int_cov": 4.89
+              "dscr": 2.39,
+              "int_cov": 4.9
             },
             {
               "year": "Y5",
@@ -726,11 +726,11 @@
               "net_income_b": 1.77,
               "ffo_b": 3.86,
               "ebitda_b": 5.38,
-              "interest_b": 1.13,
+              "interest_b": 1.12,
               "ffo_debt_pct": 17.12,
               "cushion_bps": 312,
               "dscr": 2.33,
-              "int_cov": 4.78
+              "int_cov": 4.79
             }
           ]
         },
@@ -741,8 +741,8 @@
           "roe_spread_ust": 3.01,
           "eq_pct": 50.0,
           "debt_pct": 50.0,
-          "cost_of_debt": 5.64,
-          "wacc": 6.73,
+          "cost_of_debt": 5.62,
+          "wacc": 6.72,
           "rate_base_cagr": 6.2,
           "p_rb_multiple": 0.86,
           "pe_multiple": 9.6,
@@ -750,7 +750,7 @@
           "y1_ffo_debt": 19.26,
           "y1_cushion_bps": 526,
           "y1_dscr": 2.46,
-          "y1_int_cov": 4.77,
+          "y1_int_cov": 4.78,
           "years": [
             {
               "year": "Y1",
@@ -760,12 +760,12 @@
               "debt_b": 15.5,
               "net_income_b": 1.4,
               "ffo_b": 2.99,
-              "ebitda_b": 4.17,
+              "ebitda_b": 4.16,
               "interest_b": 0.87,
               "ffo_debt_pct": 19.26,
               "cushion_bps": 526,
               "dscr": 2.46,
-              "int_cov": 4.77
+              "int_cov": 4.78
             },
             {
               "year": "Y2",
@@ -780,7 +780,7 @@
               "ffo_debt_pct": 18.52,
               "cushion_bps": 452,
               "dscr": 2.38,
-              "int_cov": 4.62
+              "int_cov": 4.63
             },
             {
               "year": "Y3",
@@ -810,7 +810,7 @@
               "ffo_debt_pct": 17.29,
               "cushion_bps": 329,
               "dscr": 2.26,
-              "int_cov": 4.38
+              "int_cov": 4.39
             },
             {
               "year": "Y5",
@@ -836,7 +836,7 @@
           "roe_spread_ust": 3.26,
           "eq_pct": 50.0,
           "debt_pct": 50.0,
-          "cost_of_debt": 4.99,
+          "cost_of_debt": 4.97,
           "wacc": 6.09,
           "rate_base_cagr": 7.76,
           "p_rb_multiple": 0.85,
@@ -855,7 +855,7 @@
               "debt_b": 15.5,
               "net_income_b": 1.28,
               "ffo_b": 2.92,
-              "ebitda_b": 3.98,
+              "ebitda_b": 3.97,
               "interest_b": 0.77,
               "ffo_debt_pct": 18.85,
               "cushion_bps": 485,
@@ -871,11 +871,11 @@
               "net_income_b": 1.38,
               "ffo_b": 3.15,
               "ebitda_b": 4.33,
-              "interest_b": 0.88,
+              "interest_b": 0.87,
               "ffo_debt_pct": 17.91,
               "cushion_bps": 391,
-              "dscr": 2.41,
-              "int_cov": 4.94
+              "dscr": 2.42,
+              "int_cov": 4.95
             },
             {
               "year": "Y3",
@@ -900,12 +900,12 @@
               "debt_b": 22.22,
               "net_income_b": 1.6,
               "ffo_b": 3.66,
-              "ebitda_b": 5.12,
+              "ebitda_b": 5.11,
               "interest_b": 1.11,
               "ffo_debt_pct": 16.45,
               "cushion_bps": 245,
               "dscr": 2.26,
-              "int_cov": 4.62
+              "int_cov": 4.63
             },
             {
               "year": "Y5",
@@ -915,12 +915,12 @@
               "debt_b": 24.82,
               "net_income_b": 1.72,
               "ffo_b": 3.94,
-              "ebitda_b": 5.56,
-              "interest_b": 1.24,
+              "ebitda_b": 5.55,
+              "interest_b": 1.23,
               "ffo_debt_pct": 15.87,
               "cushion_bps": 187,
               "dscr": 2.2,
-              "int_cov": 4.49
+              "int_cov": 4.5
             }
           ]
         }
@@ -953,7 +953,7 @@
           "roe_spread_ust": 4.71,
           "eq_pct": 52.0,
           "debt_pct": 48.0,
-          "cost_of_debt": 5.69,
+          "cost_of_debt": 5.67,
           "wacc": 7.2,
           "rate_base_cagr": 7.5,
           "p_rb_multiple": 1.32,
@@ -962,7 +962,7 @@
           "y1_ffo_debt": 22.59,
           "y1_cushion_bps": 759,
           "y1_dscr": 2.78,
-          "y1_int_cov": 5.38,
+          "y1_int_cov": 5.39,
           "years": [
             {
               "year": "Y1",
@@ -977,7 +977,7 @@
               "ffo_debt_pct": 22.59,
               "cushion_bps": 759,
               "dscr": 2.78,
-              "int_cov": 5.38
+              "int_cov": 5.39
             },
             {
               "year": "Y2",
@@ -991,7 +991,7 @@
               "interest_b": 1.65,
               "ffo_debt_pct": 21.65,
               "cushion_bps": 665,
-              "dscr": 2.68,
+              "dscr": 2.69,
               "int_cov": 5.2
             },
             {
@@ -1002,12 +1002,12 @@
               "debt_b": 32.48,
               "net_income_b": 3.15,
               "ffo_b": 6.77,
-              "ebitda_b": 9.31,
-              "interest_b": 1.85,
+              "ebitda_b": 9.3,
+              "interest_b": 1.84,
               "ffo_debt_pct": 20.83,
               "cushion_bps": 583,
-              "dscr": 2.6,
-              "int_cov": 5.04
+              "dscr": 2.61,
+              "int_cov": 5.05
             },
             {
               "year": "Y4",
@@ -1021,8 +1021,8 @@
               "interest_b": 2.05,
               "ffo_debt_pct": 20.13,
               "cushion_bps": 513,
-              "dscr": 2.53,
-              "int_cov": 4.9
+              "dscr": 2.54,
+              "int_cov": 4.91
             },
             {
               "year": "Y5",
@@ -1032,12 +1032,12 @@
               "debt_b": 40.06,
               "net_income_b": 3.64,
               "ffo_b": 7.82,
-              "ebitda_b": 10.9,
-              "interest_b": 2.28,
+              "ebitda_b": 10.89,
+              "interest_b": 2.27,
               "ffo_debt_pct": 19.52,
               "cushion_bps": 452,
-              "dscr": 2.47,
-              "int_cov": 4.78
+              "dscr": 2.48,
+              "int_cov": 4.79
             }
           ]
         },
@@ -1048,16 +1048,16 @@
           "roe_spread_ust": 3.71,
           "eq_pct": 52.0,
           "debt_pct": 48.0,
-          "cost_of_debt": 6.34,
-          "wacc": 7.45,
+          "cost_of_debt": 6.32,
+          "wacc": 7.44,
           "rate_base_cagr": 7.5,
           "p_rb_multiple": 0.95,
           "pe_multiple": 9.8,
           "tsr_pct": 10.33,
           "y1_ffo_debt": 22.21,
           "y1_cushion_bps": 721,
-          "y1_dscr": 2.63,
-          "y1_int_cov": 4.87,
+          "y1_dscr": 2.64,
+          "y1_int_cov": 4.88,
           "years": [
             {
               "year": "Y1",
@@ -1071,8 +1071,8 @@
               "interest_b": 1.64,
               "ffo_debt_pct": 22.21,
               "cushion_bps": 721,
-              "dscr": 2.63,
-              "int_cov": 4.87
+              "dscr": 2.64,
+              "int_cov": 4.88
             },
             {
               "year": "Y2",
@@ -1098,7 +1098,7 @@
               "net_income_b": 3.15,
               "ffo_b": 6.64,
               "ebitda_b": 9.39,
-              "interest_b": 2.06,
+              "interest_b": 2.05,
               "ffo_debt_pct": 20.45,
               "cushion_bps": 545,
               "dscr": 2.47,
@@ -1117,7 +1117,7 @@
               "ffo_debt_pct": 19.75,
               "cushion_bps": 475,
               "dscr": 2.41,
-              "int_cov": 4.44
+              "int_cov": 4.45
             },
             {
               "year": "Y5",
@@ -1127,8 +1127,8 @@
               "debt_b": 40.06,
               "net_income_b": 3.64,
               "ffo_b": 7.67,
-              "ebitda_b": 11.01,
-              "interest_b": 2.54,
+              "ebitda_b": 11.0,
+              "interest_b": 2.53,
               "ffo_debt_pct": 19.14,
               "cushion_bps": 414,
               "dscr": 2.35,
@@ -1143,7 +1143,7 @@
           "roe_spread_ust": 3.96,
           "eq_pct": 52.0,
           "debt_pct": 48.0,
-          "cost_of_debt": 5.69,
+          "cost_of_debt": 5.67,
           "wacc": 6.81,
           "rate_base_cagr": 9.33,
           "p_rb_multiple": 1.03,
@@ -1178,11 +1178,11 @@
               "net_income_b": 2.75,
               "ffo_b": 6.17,
               "ebitda_b": 8.48,
-              "interest_b": 1.71,
+              "interest_b": 1.7,
               "ffo_debt_pct": 20.57,
               "cushion_bps": 557,
               "dscr": 2.58,
-              "int_cov": 4.97
+              "int_cov": 4.98
             },
             {
               "year": "Y3",
@@ -1197,7 +1197,7 @@
               "ffo_debt_pct": 19.57,
               "cushion_bps": 457,
               "dscr": 2.48,
-              "int_cov": 4.78
+              "int_cov": 4.79
             },
             {
               "year": "Y4",
@@ -1207,12 +1207,12 @@
               "debt_b": 39.37,
               "net_income_b": 3.28,
               "ffo_b": 7.38,
-              "ebitda_b": 10.34,
-              "interest_b": 2.24,
+              "ebitda_b": 10.33,
+              "interest_b": 2.23,
               "ffo_debt_pct": 18.74,
               "cushion_bps": 374,
               "dscr": 2.4,
-              "int_cov": 4.62
+              "int_cov": 4.63
             },
             {
               "year": "Y5",
@@ -1222,12 +1222,12 @@
               "debt_b": 44.72,
               "net_income_b": 3.59,
               "ffo_b": 8.07,
-              "ebitda_b": 11.4,
+              "ebitda_b": 11.39,
               "interest_b": 2.54,
               "ffo_debt_pct": 18.04,
               "cushion_bps": 304,
               "dscr": 2.33,
-              "int_cov": 4.48
+              "int_cov": 4.49
             }
           ]
         }
@@ -1260,7 +1260,7 @@
           "roe_spread_ust": 4.51,
           "eq_pct": 48.0,
           "debt_pct": 52.0,
-          "cost_of_debt": 5.19,
+          "cost_of_debt": 5.17,
           "wacc": 6.69,
           "rate_base_cagr": 7.9,
           "p_rb_multiple": 1.37,
@@ -1269,7 +1269,7 @@
           "y1_ffo_debt": 19.92,
           "y1_cushion_bps": 392,
           "y1_dscr": 2.59,
-          "y1_int_cov": 5.21,
+          "y1_int_cov": 5.22,
           "years": [
             {
               "year": "Y1",
@@ -1279,12 +1279,12 @@
               "debt_b": 32.24,
               "net_income_b": 2.83,
               "ffo_b": 6.42,
-              "ebitda_b": 8.72,
+              "ebitda_b": 8.71,
               "interest_b": 1.67,
               "ffo_debt_pct": 19.92,
               "cushion_bps": 392,
               "dscr": 2.59,
-              "int_cov": 5.21
+              "int_cov": 5.22
             },
             {
               "year": "Y2",
@@ -1299,7 +1299,7 @@
               "ffo_debt_pct": 19.09,
               "cushion_bps": 309,
               "dscr": 2.51,
-              "int_cov": 5.04
+              "int_cov": 5.05
             },
             {
               "year": "Y3",
@@ -1314,7 +1314,7 @@
               "ffo_debt_pct": 18.38,
               "cushion_bps": 238,
               "dscr": 2.43,
-              "int_cov": 4.89
+              "int_cov": 4.9
             },
             {
               "year": "Y4",
@@ -1324,12 +1324,12 @@
               "debt_b": 45.41,
               "net_income_b": 3.55,
               "ffo_b": 8.07,
-              "ebitda_b": 11.21,
+              "ebitda_b": 11.2,
               "interest_b": 2.35,
               "ffo_debt_pct": 17.77,
               "cushion_bps": 177,
               "dscr": 2.37,
-              "int_cov": 4.76
+              "int_cov": 4.77
             },
             {
               "year": "Y5",
@@ -1339,11 +1339,11 @@
               "debt_b": 50.52,
               "net_income_b": 3.83,
               "ffo_b": 8.71,
-              "ebitda_b": 12.17,
-              "interest_b": 2.62,
+              "ebitda_b": 12.16,
+              "interest_b": 2.61,
               "ffo_debt_pct": 17.23,
               "cushion_bps": 123,
-              "dscr": 2.31,
+              "dscr": 2.32,
               "int_cov": 4.65
             }
           ]
@@ -1355,8 +1355,8 @@
           "roe_spread_ust": 3.51,
           "eq_pct": 48.0,
           "debt_pct": 52.0,
-          "cost_of_debt": 5.84,
-          "wacc": 6.96,
+          "cost_of_debt": 5.82,
+          "wacc": 6.95,
           "rate_base_cagr": 7.9,
           "p_rb_multiple": 0.94,
           "pe_multiple": 9.9,
@@ -1390,11 +1390,11 @@
               "net_income_b": 3.05,
               "ffo_b": 6.8,
               "ebitda_b": 9.59,
-              "interest_b": 2.12,
+              "interest_b": 2.11,
               "ffo_debt_pct": 18.74,
               "cushion_bps": 274,
               "dscr": 2.38,
-              "int_cov": 4.53
+              "int_cov": 4.54
             },
             {
               "year": "Y3",
@@ -1424,7 +1424,7 @@
               "ffo_debt_pct": 17.42,
               "cushion_bps": 142,
               "dscr": 2.25,
-              "int_cov": 4.28
+              "int_cov": 4.29
             },
             {
               "year": "Y5",
@@ -1435,11 +1435,11 @@
               "net_income_b": 3.83,
               "ffo_b": 8.53,
               "ebitda_b": 12.32,
-              "interest_b": 2.95,
+              "interest_b": 2.94,
               "ffo_debt_pct": 16.88,
               "cushion_bps": 88,
               "dscr": 2.2,
-              "int_cov": 4.18
+              "int_cov": 4.19
             }
           ]
         },
@@ -1450,7 +1450,7 @@
           "roe_spread_ust": 3.76,
           "eq_pct": 48.0,
           "debt_pct": 52.0,
-          "cost_of_debt": 5.19,
+          "cost_of_debt": 5.17,
           "wacc": 6.33,
           "rate_base_cagr": 9.79,
           "p_rb_multiple": 1.03,
@@ -1459,7 +1459,7 @@
           "y1_ffo_debt": 19.23,
           "y1_cushion_bps": 323,
           "y1_dscr": 2.52,
-          "y1_int_cov": 5.05,
+          "y1_int_cov": 5.06,
           "years": [
             {
               "year": "Y1",
@@ -1474,7 +1474,7 @@
               "ffo_debt_pct": 19.23,
               "cushion_bps": 323,
               "dscr": 2.52,
-              "int_cov": 5.05
+              "int_cov": 5.06
             },
             {
               "year": "Y2",
@@ -1484,12 +1484,12 @@
               "debt_b": 37.45,
               "net_income_b": 2.86,
               "ffo_b": 6.81,
-              "ebitda_b": 9.38,
+              "ebitda_b": 9.37,
               "interest_b": 1.94,
               "ffo_debt_pct": 18.18,
               "cushion_bps": 218,
               "dscr": 2.41,
-              "int_cov": 4.83
+              "int_cov": 4.84
             },
             {
               "year": "Y3",
@@ -1500,7 +1500,7 @@
               "net_income_b": 3.14,
               "ffo_b": 7.47,
               "ebitda_b": 10.4,
-              "interest_b": 2.24,
+              "interest_b": 2.23,
               "ffo_debt_pct": 17.31,
               "cushion_bps": 131,
               "dscr": 2.32,
@@ -1514,7 +1514,7 @@
               "debt_b": 49.45,
               "net_income_b": 3.45,
               "ffo_b": 8.21,
-              "ebitda_b": 11.53,
+              "ebitda_b": 11.52,
               "interest_b": 2.56,
               "ffo_debt_pct": 16.59,
               "cushion_bps": 59,
@@ -1534,7 +1534,7 @@
               "ffo_debt_pct": 15.99,
               "cushion_bps": -1,
               "dscr": 2.19,
-              "int_cov": 4.37
+              "int_cov": 4.38
             }
           ]
         }
@@ -1567,8 +1567,8 @@
           "roe_spread_ust": 8.81,
           "eq_pct": 38.0,
           "debt_pct": 62.0,
-          "cost_of_debt": 6.14,
-          "wacc": 8.25,
+          "cost_of_debt": 6.12,
+          "wacc": 8.24,
           "rate_base_cagr": 1.0,
           "p_rb_multiple": 1.39,
           "pe_multiple": 10.0,
@@ -1576,7 +1576,7 @@
           "y1_ffo_debt": 17.49,
           "y1_cushion_bps": -451,
           "y1_dscr": 2.22,
-          "y1_int_cov": 4.15,
+          "y1_int_cov": 4.16,
           "years": [
             {
               "year": "Y1",
@@ -1591,7 +1591,7 @@
               "ffo_debt_pct": 17.49,
               "cushion_bps": -451,
               "dscr": 2.22,
-              "int_cov": 4.15
+              "int_cov": 4.16
             },
             {
               "year": "Y2",
@@ -1632,7 +1632,7 @@
               "net_income_b": 1.3,
               "ffo_b": 2.68,
               "ebitda_b": 4.03,
-              "interest_b": 1.07,
+              "interest_b": 1.06,
               "ffo_debt_pct": 15.45,
               "cushion_bps": -655,
               "dscr": 2.03,
@@ -1647,11 +1647,11 @@
               "net_income_b": 1.31,
               "ffo_b": 2.71,
               "ebitda_b": 4.11,
-              "interest_b": 1.12,
+              "interest_b": 1.11,
               "ffo_debt_pct": 14.88,
               "cushion_bps": -712,
               "dscr": 1.98,
-              "int_cov": 3.68
+              "int_cov": 3.69
             }
           ]
         },
@@ -1662,8 +1662,8 @@
           "roe_spread_ust": 7.81,
           "eq_pct": 38.0,
           "debt_pct": 62.0,
-          "cost_of_debt": 6.79,
-          "wacc": 8.57,
+          "cost_of_debt": 6.77,
+          "wacc": 8.56,
           "rate_base_cagr": 1.0,
           "p_rb_multiple": 1.25,
           "pe_multiple": 9.1,
@@ -1671,7 +1671,7 @@
           "y1_ffo_debt": 17.08,
           "y1_cushion_bps": -492,
           "y1_dscr": 2.12,
-          "y1_int_cov": 3.79,
+          "y1_int_cov": 3.8,
           "years": [
             {
               "year": "Y1",
@@ -1686,7 +1686,7 @@
               "ffo_debt_pct": 17.08,
               "cushion_bps": -492,
               "dscr": 2.12,
-              "int_cov": 3.79
+              "int_cov": 3.8
             },
             {
               "year": "Y2",
@@ -1697,7 +1697,7 @@
               "net_income_b": 1.27,
               "ffo_b": 2.56,
               "ebitda_b": 3.91,
-              "interest_b": 1.07,
+              "interest_b": 1.06,
               "ffo_debt_pct": 16.34,
               "cushion_bps": -566,
               "dscr": 2.05,
@@ -1742,7 +1742,7 @@
               "net_income_b": 1.31,
               "ffo_b": 2.63,
               "ebitda_b": 4.16,
-              "interest_b": 1.24,
+              "interest_b": 1.23,
               "ffo_debt_pct": 14.47,
               "cushion_bps": -753,
               "dscr": 1.88,
@@ -1757,7 +1757,7 @@
           "roe_spread_ust": 8.06,
           "eq_pct": 38.0,
           "debt_pct": 62.0,
-          "cost_of_debt": 6.14,
+          "cost_of_debt": 6.12,
           "wacc": 7.96,
           "rate_base_cagr": 1.82,
           "p_rb_multiple": 1.33,
@@ -1766,7 +1766,7 @@
           "y1_ffo_debt": 17.03,
           "y1_cushion_bps": -497,
           "y1_dscr": 2.18,
-          "y1_int_cov": 4.06,
+          "y1_int_cov": 4.07,
           "years": [
             {
               "year": "Y1",
@@ -1781,7 +1781,7 @@
               "ffo_debt_pct": 17.03,
               "cushion_bps": -497,
               "dscr": 2.18,
-              "int_cov": 4.06
+              "int_cov": 4.07
             },
             {
               "year": "Y2",
@@ -1792,7 +1792,7 @@
               "net_income_b": 1.21,
               "ffo_b": 2.58,
               "ebitda_b": 3.82,
-              "interest_b": 0.98,
+              "interest_b": 0.97,
               "ffo_debt_pct": 16.22,
               "cushion_bps": -578,
               "dscr": 2.1,
@@ -1822,7 +1822,7 @@
               "net_income_b": 1.26,
               "ffo_b": 2.68,
               "ebitda_b": 4.06,
-              "interest_b": 1.11,
+              "interest_b": 1.1,
               "ffo_debt_pct": 14.84,
               "cushion_bps": -716,
               "dscr": 1.97,
@@ -1841,12 +1841,12 @@
               "ffo_debt_pct": 14.25,
               "cushion_bps": -775,
               "dscr": 1.92,
-              "int_cov": 3.56
+              "int_cov": 3.57
             }
           ]
         }
       }
     }
   ],
-  "generated_at_utc": "2026-12-20T05:10:23Z"
+  "generated_at_utc": "2026-12-21T20:55:52Z"
 }
