@@ -1,6 +1,6 @@
 {
   "ust_10y_pct": 5.04,
-  "ust_date": "2026-12-24",
+  "ust_date": "2026-12-28",
   "bbb_oas_pct": 1.21,
   "data_source": "FRED 10Y Treasury (DGS10), ICE BofA BBB OAS & Public Regulatory Benchmarks",
   "archetype_count": 6,
@@ -1848,5 +1848,5 @@
       }
     }
   ],
-  "generated_at_utc": "2026-12-29T19:45:15Z"
+  "generated_at_utc": "2026-12-30T19:13:45Z"
 }
